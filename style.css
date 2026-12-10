@@ -171,6 +171,10 @@ a:focus-visible, button:focus-visible {
   .pill { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
 }
 .cta-row .quiet { font-size: 15px; }
+/* Apple's official "Download on the App Store" badge, used as supplied */
+.store-badge { display: inline-block; line-height: 0; border-radius: 9px; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.store-badge:focus-visible { outline: 3px solid var(--brown); outline-offset: 3px; }
 
 /* phone standing in the grass */
 .phone {
